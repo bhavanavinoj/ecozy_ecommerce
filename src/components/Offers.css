@@ -1,0 +1,234 @@
+/* src/components/Offers.css */
+.offers-section {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.offers-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+/* Countdown */
+.countdown-wrap {
+  text-align: center;
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  padding: 16px 24px;
+  flex-shrink: 0;
+}
+
+.countdown-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-light);
+  margin-bottom: 8px;
+}
+
+.countdown {
+  display: flex;
+  gap: 8px;
+}
+
+.count-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--green-deep);
+  color: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  min-width: 52px;
+}
+
+.count-block strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.count-block em {
+  font-style: normal;
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green-muted);
+  margin-top: 2px;
+}
+
+/* Flash banner */
+.flash-banner {
+  background: linear-gradient(135deg, var(--green-deep), var(--olive));
+  color: var(--white);
+  border-radius: var(--radius-md);
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-size: 14px;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.flash-banner strong {
+  font-weight: 700;
+  background: var(--gold-light);
+  color: var(--text-dark);
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+/* Deals grid */
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.deal-card {
+  display: flex;
+  gap: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.deal-emoji-wrap {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  line-height: 1;
+}
+
+.deal-info {
+  padding: 20px;
+}
+
+.deal-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.deal-discount {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e25a3a;
+  background: #fdeede;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.deal-code-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deal-code-label {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.deal-code {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--cream-dark);
+  color: var(--green-deep);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.copy-btn {
+  font-size: 11px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid var(--green-light);
+  color: var(--green-deep);
+  padding: 3px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.copy-btn:hover {
+  background: var(--green-muted);
+}
+
+/* Newsletter */
+.newsletter-band {
+  background: var(--cream-dark);
+  border-radius: var(--radius-lg);
+  padding: 40px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.newsletter-text h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.newsletter-text p {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 12px 20px;
+  border: 2px solid var(--sand);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-dark);
+  outline: none;
+  width: 260px;
+  transition: border-color 0.2s;
+}
+
+.newsletter-form input:focus {
+  border-color: var(--green-light);
+}
+
+@media (max-width: 900px) {
+  .deals-grid { grid-template-columns: 1fr; }
+  .newsletter-band { padding: 28px 24px; }
+  .newsletter-form input { width: 100%; }
+  .newsletter-form { width: 100%; }
+}
+
+@media (max-width: 600px) {
+  .flash-banner { font-size: 12px; gap: 8px; }
+}
